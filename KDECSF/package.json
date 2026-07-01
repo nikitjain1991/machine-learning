@@ -1,0 +1,15 @@
+{
+  "name": "kdecsf-presentation",
+  "version": "1.0.0",
+  "description": "KDECSF v1.0 Technical Design Review - PowerPoint Presentation Generator",
+  "main": "generate.js",
+  "scripts": {
+    "build": "node generate.js",
+    "start": "node generate.js"
+  },
+  "dependencies": {
+    "pptxgenjs": "^3.12.0"
+  },
+  "author": "Kumbh Digital Ecosystem",
+  "license": "RESTRICTED"
+}
